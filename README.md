@@ -30,4 +30,4 @@ Artificial Neural Network (ANN).
 - Accuracy Visualization
 
 ## Author
-Aditya Kesharwani
+Akarsh Anand Jaiswal 
